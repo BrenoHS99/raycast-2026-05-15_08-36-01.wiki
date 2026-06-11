@@ -1,6 +1,6 @@
 # Projeto Raycast
-Autores:
-__Breno Henrique da Silva Souza__
+Autores:</b>
+__Breno Henrique da Silva Souza__</b>
 __Gabriel Coutinho Baptista__
 
 
