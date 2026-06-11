@@ -1,11 +1,10 @@
 # Projeto Raycast
-Autores:</b>
-__Breno Henrique da Silva Souza__</b>
-__Gabriel Coutinho Baptista__
+_Autores:_<br>
+_Breno Henrique da Silva Souza_<br>
+_Gabriel Coutinho Baptista_
 
-
-
-
+Projeto que mostra as 3 principais funcionalidades do **Raycast**, sendo elas o **Raycast** padrão, **ViewportPointToRay** e **ScreenPointToRay**.<br>
+Essas funções são demonstradas a partir de pequenos jogos simples de tiro ao alvo e de derrotar inimigos.
 
 ***
 
