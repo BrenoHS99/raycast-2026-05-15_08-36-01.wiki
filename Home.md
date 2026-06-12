@@ -8,8 +8,6 @@ Essas funções são demonstradas a partir de pequenos jogos simples de tiro ao 
 Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detecção de alvo, Pontuação e Movimentação.
 
 ***
-## *LINK REPOSITÓRIO*
-https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01.git
 
 ## *SUMÁRIO*
 - [Button.cs](https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01/wiki/Button.cs) <br>
@@ -44,7 +42,8 @@ Esse sistema pode ser usado para testar as habilidades do jogador e seu tempo de
 
 Saindo da área dos alvos normais, o jogador pode encontrar outros alvos vermelhos "Em patrulha". eles não reagem ou causam danos aos jogadores, mas se assemelham a formas humanoides para passar uma sensação de estar enfrentando inimigos reais.
 
-
+## *LINK REPOSITÓRIO*
+https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01.git
 
 ***
 ### *ASSETS USADOS*
