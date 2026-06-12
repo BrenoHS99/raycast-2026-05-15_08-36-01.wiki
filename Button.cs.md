@@ -1,5 +1,5 @@
 ## Código completo:
-```
+```cs
 using UnityEngine;
 
 public class Button : MonoBehaviour
@@ -24,7 +24,7 @@ public class Button : MonoBehaviour
 ## *Objetivo do código*
 Esse script foi feito apenas para criar uma função pública para os botões que modificam a variável de velocidade do **GameObject** ***SpeedMultiplier.***<br>
 ### FUNÇÃO QUE ALTERA A VELOCIDADE:
-```
+```cs
 public void ChangeSpeed(float amount)
     {
         speedScript.SpeedAmount(speedChanging);
