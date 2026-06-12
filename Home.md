@@ -40,7 +40,7 @@ Esse sistema pode ser usado para testar as habilidades do jogador e seu tempo de
 
 *Sistema de "Inimigos"*<br>
 
-Saindo da área dos alvos normais, o jogador pode encontrar outros alvos vermelhos "Em patrulha". eles não reagem ou causam danos aos jogadores, mas se assemelham a formas humanoides para passar uma sensação de estar enfrentando inimigos reais.
+Saindo da área dos alvos normais, o jogador pode encontrar outros alvos vermelhos "Em patrulha". Eles atiram em intervalos aleatórios de tempo em direção reta, retornando o jogador o ponto de início caso seja atingido, se assemelham a formas humanoides para passar uma sensação de estar enfrentando inimigos reais.
 
 ## *LINK REPOSITÓRIO*
 https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01.git
