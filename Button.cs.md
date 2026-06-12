@@ -1,4 +1,4 @@
-## *Código completo:*
+## Código completo:
 ```
 using UnityEngine;
 
