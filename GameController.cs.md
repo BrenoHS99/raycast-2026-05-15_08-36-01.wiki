@@ -70,4 +70,4 @@ public string GetScreenText()
         return screenText.text;
     }
 ```
-Essa função pega qual o texto atual que está presente na tela, feito para ser usado por outros scripts para pegar o texto e tendo a possibilidade de usar em condicionais.
+Essa função pega qual o texto atual que está presente na tela, feito para ser usado por outros scripts para pegar o texto e podendo ser usado em condicionais.
