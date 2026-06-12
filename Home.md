@@ -48,3 +48,9 @@ https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01.git
 ***
 ### *ASSETS USADOS*
 [Kinematic Character Controller](https://assetstore.unity.com/packages/tools/physics/kinematic-character-controller-99131)
+
+### *REFERÊNCIAS*
+- [Unity Documentation - Random.Range](https://docs.unity3d.com/6000.4/Documentation/ScriptReference/Random.Range.html)
+- [Unity Documentation - GameObject.CreatePrimitive](https://docs.unity3d.com/6000.4/Documentation/ScriptReference/GameObject.CreatePrimitive.html)
+- [Unity Documentation - Physics.Raycast](https://docs.unity3d.com/6000.4/Documentation/ScriptReference/Physics.Raycast.html)
+- [Unity Documentation - Camera.ViewportPointToRay](https://docs.unity3d.com/6000.4/Documentation/ScriptReference/Camera.ViewportPointToRay.html)
