@@ -96,4 +96,4 @@ public IEnumerator despawnTarget()
         }
     }
 ```
-Essa função faz com que o alvo seja destruído depois de um determinado intervalo de tempo sem ser clicado (1.5 segundos), alterando sua cor para violeta quando estiver faltando 0.5 segundos. Feita para ser acessível através de outro código, nesse caso o código que faz com que o alvo seja instanciado.
+Essa função faz com que o alvo seja destruído depois de um determinado intervalo de tempo sem ser clicado (1.5 segundos), alterando sua cor para violeta quando estiver faltando 0.5 segundos. Ela é chamada direto no void Start(), já começando o timer quando instanciado
