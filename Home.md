@@ -10,10 +10,10 @@ Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detec�
 ***
 ## SUMÁRIO
 
-##*OBJETIVO*
+## *OBJETIVO*
 Com esse FPS Sandbox Raycast, aplicaremos conhecimentos relacionados ao uso de raycast e suas vertentes em um jogo simples que se assemelha a um "aim trainer". (Ex: Aimlabs) Assim, reforçando fundamentos e potencialmente aprendendo novas funcionalidades e mecânicas no caminho, tanto em Unity quanto em C#.
 
-##*MECÂNICAS* <br>
+## *MECÂNICAS* <br>
 
 Sistema de tiro utilizando *raycast* <br>
 
