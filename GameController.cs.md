@@ -45,7 +45,7 @@ public class GameController : MonoBehaviour
 ## *Objetivo do código*
 É um script que foca em manipular alguns elementos gerais do projeto, como o sistema de pontuação e os textos que aparecem na tela.
 
-### FUNÇÃO QUE MUDA O TEXTO DE *SCORE*:
+### CÓDIGO QUE MUDA O TEXTO DE *SCORE*:
 ```cs
 void Update()
     {
