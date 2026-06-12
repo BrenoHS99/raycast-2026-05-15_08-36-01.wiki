@@ -66,4 +66,4 @@ IEnumerator SpawnLoop()
         }
     }
 ```
-Essa função ela instancia alvos em loop a cada determinados intervalos de tempo, sendo divididos pela variável ***speedMultiplier*** para ser aplicada a velocidade de geração. Cada alvo é instanciado em uma posição aleatória, como é possível perceber na variável ***randomPosition***, que possui 2 **Random.Range()** que geram um número aleatório entre 2 valores.
+Essa função instancia alvos em loop a cada determinados intervalos de tempo, sendo divididos pela variável ***speedMultiplier*** para ser aplicada a velocidade de geração. Cada alvo é instanciado em uma posição aleatória, como é possível perceber na variável ***randomPosition***, que possui 2 **Random.Range()** que geram um número aleatório entre 2 valores.
