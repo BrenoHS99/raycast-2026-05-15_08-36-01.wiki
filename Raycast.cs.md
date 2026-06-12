@@ -146,7 +146,7 @@ IEnumerator hitPositions(Vector3 position)
 
 Essa função está criando um objeto primitivo de esfera, através do comando **GameObject.CreatePrimitive()**, após isso são aplicadas a sua escala, sua posição e sua cor (roxa). Feita para ser possível identificar aonde os **Raycasts** estão acertando.
 
-## Explicação completa do void Update():
+## Explicação void Update():
 
 ### Botão esquerdo com o mouse destravado:
 ```cs
