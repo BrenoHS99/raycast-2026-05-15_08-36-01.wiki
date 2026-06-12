@@ -12,12 +12,10 @@ Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detec�
 
 
 
-
-
-
 MECÂNICAS
-Sistema de tiro utilizando *raycast*
-Alvos aparecem na parede e tem que ser eliminados utilizando o clique e o cursor do mouse em um tempo determinado.
+Sistema de tiro utilizando *raycast* <br>
+
+Alvos aparecem na parede e tem que ser eliminados utilizando o clique e o cursor do mouse em um tempo determinado. <br>
 O sistema de raycast segue um fluxo simples de ser lançado a partir do clique, verificar colisão e então retornar os valores.
 
 ***
