@@ -16,7 +16,8 @@ MECÂNICAS <br>
 Sistema de tiro utilizando *raycast* <br>
 
 Dentro da área inicial do jogo, alvos aparecem na parede e tem que ser eliminados utilizando o clique e o cursor do mouse em um tempo determinado. 
-O sistema de raycast segue um fluxo simples de ser lançado a partir do clique, verificar colisão e então retornar os valores. <br>
+O sistema de raycast segue um fluxo simples de ser lançado a partir do clique, verificar colisão e então retornar os valores.<br>
+
 Sistema de alvos <br>
 Nessa area, os alvos são distribuidos aleatoriamente em um espaço pré determinado, e após alguns segundos se autodestroem caso não sejam eliminados. A eliminação dos alvos se relaciona diretamente com o sistema de score.
 
