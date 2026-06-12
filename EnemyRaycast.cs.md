@@ -102,4 +102,4 @@ void ShootingRaycast()
     }
 ```
 
-Essa é a função que faz atira o **Raycast**, ela retorna o jogador para a posição determinada pelo **GameObject** ***respawnPoint*** caso seja atingido.
+Essa é a função que atira o **Raycast**, ela retorna o jogador para a posição determinada pelo **GameObject** ***respawnPoint*** caso seja atingido.
