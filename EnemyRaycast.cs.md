@@ -1,5 +1,5 @@
 ## Código completo:
-```
+```cs
 using System.Collections;
 using UnityEngine;
 
@@ -57,7 +57,7 @@ public class EnemyRaycast : MonoBehaviour
 O script inteiro se baseia nas funções que cada inimigo irá realizar, atirando **Raycasts** em intervalos de tempos aleatórios que fazem com que o jogador retorne ao ponto inicial ao ser atingido.
 
 ### FUNÇÃO LOOP DE ATIRAR:
-```
+```cs
 IEnumerator shootingLoop()
     {
         Debug.Log("Started while loop");
@@ -76,7 +76,7 @@ IEnumerator shootingLoop()
 Essa função chama a função **ShootingRaycast()** em intervalos de tempo aleatórios (entre 0.5 e 2 segundos).
 
 ### FUNÇÃO DE ATIRAR RAYCAST:
-```
+```cs
 void ShootingRaycast()
     {
         Debug.Log("Shot raycast");
