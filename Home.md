@@ -20,27 +20,27 @@ Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detec�
 - [TargetSpawning.cs](https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01/wiki/TargetSpawning.cs)
 
 ## *OBJETIVO*
-Com esse **FPS Sandbox Raycast**, aplicaremos conhecimentos relacionados ao uso de raycast e suas vertentes em um jogo simples que se assemelha a um "aim trainer". (Ex: Aimlabs) Assim, reforçando fundamentos e potencialmente aprendendo novas funcionalidades e mecânicas no caminho, tanto em Unity quanto em C#.
+Com esse **FPS Sandbox Raycast**, aplicaremos conhecimentos relacionados ao uso de **Raycast** e suas vertentes em um jogo simples que se assemelha a um "aim trainer". (Ex: Aimlabs) Assim, reforçando fundamentos e potencialmente aprendendo novas funcionalidades e mecânicas no caminho, tanto em **Unity** quanto em **C#**.
 
 ## *MECÂNICAS* <br>
 
 Sistema de tiro utilizando **Raycast** <br>
 
-Dentro da área inicial do jogo, alvos aparecem na parede e tem que ser eliminados utilizando o clique e o cursor do mouse em um tempo determinado. 
+Dentro da área inicial do jogo, alvos aparecem na parede e são eliminados utilizando o botão esquerdo e o cursor do mouse em um tempo determinado. 
 O sistema de **Raycast** segue um fluxo simples de ser lançado a partir do clique, verificar colisão e então retornar os valores.<br>
 
 *Sistema de alvos*<br>
 
-Nessa área, os alvos são destribuidos aleatoriamente em um espaço pré determinado, e após alguns segundos se autodestroem caso não sejam eliminados. A eliminação dos alvos se relaciona diretamente com o sistema de score.
+Nessa área, os alvos são distribuídos aleatoriamente em um espaço pré-determinado, e após alguns segundos se autodestroem caso não sejam eliminados. A eliminação dos alvos se relaciona diretamente com o sistema de pontuação (*score*).
 
 *Sistema de Mudança de Velocidade*<br>
 
-Próximo aos alvos, tem botões que quando pressionados, alteram a velocidade com qual os alvos aparecem e desaparecem na área.
+Próximo aos alvos, existem botões que quando pressionados, alteram a velocidade com qual os alvos aparecem e desaparecem na área.
 Esse sistema pode ser usado para testar as habilidades do jogador e seu tempo de reação, reforçando a dificuldade do jogo.
 
 *Sistema de "Inimigos"*<br>
 
-Saindo da área dos alvos normais, o jogador pode encontrar outros alvos vermelhos "Em patrulha". Eles atiram em intervalos aleatórios de tempo em direção reta, retornando o jogador o ponto de início caso seja atingido, se assemelham a formas humanoides para passar uma sensação de estar enfrentando inimigos reais.
+Saindo da área dos alvos normais, o jogador pode encontrar outros alvos vermelhos estáticos em posições estratégicas. Eles atiram em intervalos aleatórios de tempo em direção reta, retornando o jogador ao ponto de início caso seja atingido, se assemelham à formas humanoides para passar uma sensação de estar enfrentando inimigos reais.
 
 ## *LINK REPOSITÓRIO*
 https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01.git
