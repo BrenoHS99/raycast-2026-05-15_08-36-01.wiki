@@ -61,7 +61,7 @@ public void ScreenTextDisplay(string text)
         screenText.text = text;
     }
 ```
-Essa função ela muda o texto que fica um pouco abaixo do meio da tela, feito para indicar aonde é possível interagir e qual botão pressionar, como os botões que mudam o texto para "Press Left Mouse to interact".
+Essa função muda o texto que fica um pouco abaixo do meio da tela, feito para indicar aonde é possível interagir e qual botão pressionar, como os botões que mudam o texto para "Press Left Mouse to interact".
 
 ### FUNÇÃO QUE RETORNA O TEXTO DA TELA:
 ```cs
