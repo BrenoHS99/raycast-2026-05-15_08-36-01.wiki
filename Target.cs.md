@@ -1,17 +1,59 @@
 ## Código completo:
 ```cs
+using System.Collections;
+using TMPro;
 using UnityEngine;
 
-public class EnemySpawner : MonoBehaviour
+public class Target : MonoBehaviour
 {
-    public GameObject enemyObj;
+    private Renderer render;
+    public bool destroying = false;
 
-    // ativado toda vez que o jogador entra no BoxCollider, faz com que gere inimigos em cada EnemySpawner
-    private void OnTriggerEnter(Collider other)
+    private GameObject targetSpawner;
+    private TargetSpawning spawnerScript;
+
+    private GameObject gameControllerObj;
+    private GameController gameController;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
     {
-        foreach (Transform child in transform)
+        render = GetComponent<Renderer>();
+        targetSpawner = transform.parent.gameObject;
+        spawnerScript = targetSpawner.GetComponent<TargetSpawning>();
+        render.material.color = Color.yellow;
+        StartCoroutine(despawnTarget());
+        gameControllerObj = GameObject.FindGameObjectWithTag("GameController");
+        gameController = gameControllerObj.GetComponent<GameController>();
+    }
+
+    // funcao que destroi o alvo quando clicado
+    public IEnumerator destroyTarget()
+    {
+        destroying = true;
+        render.material.color = Color.red;
+        yield return new WaitForSeconds(0.3f);
+        if(this.gameObject != null)
         {
-            Instantiate(enemyObj, child.transform.position, child.transform.rotation);
+            spawnerScript.targetAmount--;
+            gameController.score += gameController.scoreGainAmount;
+            Destroy(this.gameObject);
+        }
+    }
+    // funcao que destroi o alvo se ele nao for clicado por um tempo
+    public IEnumerator despawnTarget()
+    {
+        yield return new WaitForSeconds(1f);
+        if (!destroying)
+        {
+            render.material.color = Color.violet;
+        }
+        yield return new WaitForSeconds(0.5f);
+        if (this.gameObject != null && !destroying)
+        {
+            spawnerScript.targetAmount--;
+            gameController.score -= gameController.scoreLossAmount;
+            Destroy(this.gameObject);
         }
     }
 }
@@ -54,4 +96,4 @@ public IEnumerator despawnTarget()
         }
     }
 ```
-Essa função faz com que o alvo desapareça depois de um determinado intervalo de tempo (1.5 segundos), feita para ser acessível através de outro código, nesse caso o código que faz com que o alvo seja instanciado.
+Essa função faz com que o alvo seja destruído depois de um determinado intervalo de tempo sem ser clicado (1.5 segundos), alterando sua cor para violeta quando estiver faltando 0.5 segundos. Feita para ser acessível através de outro código, nesse caso o código que faz com que o alvo seja instanciado.
