@@ -30,6 +30,7 @@ Próximo aos alvos, tem botões que quando pressionados, alteram a velocidade co
 Esse sistema pode ser usado para testar as habilidades do jogador e seu tempo de reação, reforçando a dificuldade do jogo.
 
 *Sistema de "Inimigos"*<br>
+
 Saindo da área dos alvos normais, o jogador pode encontrar outros alvos vermelhos "Em patrulha". eles não reagem ou causam danos aos jogadores, mas se assemelham a formas humanoides para passar uma sensação de estar enfrentando inimigos reais.
 
 
