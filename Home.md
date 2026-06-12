@@ -8,6 +8,9 @@ Essas funções são demonstradas a partir de pequenos jogos simples de tiro ao 
 Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detecção de alvo, Pontuação e Movimentação.
 
 ***
+## *LINK REPOSITÓRIO*
+https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01.git
+
 ## *SUMÁRIO*
 - [Button.cs](https://github.com/BrenoHS99/raycast-2026-05-15_08-36-01/wiki/Button.cs) <br>
 - [EnemyRaycast.cs]() <br>
@@ -19,14 +22,14 @@ Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detec�
 - [TargetSpawning.cs]()
 
 ## *OBJETIVO*
-Com esse FPS Sandbox Raycast, aplicaremos conhecimentos relacionados ao uso de raycast e suas vertentes em um jogo simples que se assemelha a um "aim trainer". (Ex: Aimlabs) Assim, reforçando fundamentos e potencialmente aprendendo novas funcionalidades e mecânicas no caminho, tanto em Unity quanto em C#.
+Com esse **FPS Sandbox Raycast**, aplicaremos conhecimentos relacionados ao uso de raycast e suas vertentes em um jogo simples que se assemelha a um "aim trainer". (Ex: Aimlabs) Assim, reforçando fundamentos e potencialmente aprendendo novas funcionalidades e mecânicas no caminho, tanto em Unity quanto em C#.
 
 ## *MECÂNICAS* <br>
 
 Sistema de tiro utilizando **Raycast** <br>
 
 Dentro da área inicial do jogo, alvos aparecem na parede e tem que ser eliminados utilizando o clique e o cursor do mouse em um tempo determinado. 
-O sistema de raycast segue um fluxo simples de ser lançado a partir do clique, verificar colisão e então retornar os valores.<br>
+O sistema de **Raycast** segue um fluxo simples de ser lançado a partir do clique, verificar colisão e então retornar os valores.<br>
 
 *Sistema de alvos*<br>
 
