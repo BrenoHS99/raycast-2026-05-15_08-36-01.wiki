@@ -22,7 +22,7 @@ public class Button : MonoBehaviour
 }
 ```
 ## *Objetivo do código*
-Esse script foi feito apenas para criar uma função pública para os botões que modificam a variável de velocidade do **GameObject** SpeedMultiplier.<br>
+Esse script foi feito apenas para criar uma função pública para os botões que modificam a variável de velocidade do **GameObject** ***SpeedMultiplier.***<br>
 ### FUNÇÃO QUE ALTERA A VELOCIDADE:
 ```
 public void ChangeSpeed(float amount)
