@@ -15,7 +15,7 @@ Com esse FPS Sandbox Raycast, aplicaremos conhecimentos relacionados ao uso de r
 
 ## *MECÂNICAS* <br>
 
-Sistema de tiro utilizando *raycast* <br>
+Sistema de tiro utilizando **Raycast** <br>
 
 Dentro da área inicial do jogo, alvos aparecem na parede e tem que ser eliminados utilizando o clique e o cursor do mouse em um tempo determinado. 
 O sistema de raycast segue um fluxo simples de ser lançado a partir do clique, verificar colisão e então retornar os valores.<br>
