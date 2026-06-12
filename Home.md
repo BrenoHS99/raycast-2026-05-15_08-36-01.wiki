@@ -47,5 +47,5 @@ Saindo da área dos alvos normais, o jogador pode encontrar outros alvos vermelh
 
 
 ***
-### ASSETS USADOS
+### *ASSETS USADOS*
 [Kinematic Character Controller](https://assetstore.unity.com/packages/tools/physics/kinematic-character-controller-99131)
