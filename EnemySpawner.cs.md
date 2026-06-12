@@ -29,4 +29,4 @@ private void OnTriggerEnter(Collider other)
         }
     }
 ```
-O **foreach** ativa a função **Instantiate()** em cada ***EnemySpawner***.
+O **foreach** ativa o método **Instantiate()** em cada ***EnemySpawner***.
