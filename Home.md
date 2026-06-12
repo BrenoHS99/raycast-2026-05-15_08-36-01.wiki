@@ -12,7 +12,7 @@ Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detec�
 
 
 
-MECÂNICAS
+MECÂNICAS <br>
 Sistema de tiro utilizando *raycast* <br>
 
 Alvos aparecem na parede e tem que ser eliminados utilizando o clique e o cursor do mouse em um tempo determinado. <br>
