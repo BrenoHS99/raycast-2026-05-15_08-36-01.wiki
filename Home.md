@@ -3,7 +3,7 @@ _Autores:_<br>
 _Breno Henrique da Silva Souza_<br>
 _Gabriel Coutinho Baptista_
 <br><br><br><br>
-Projeto que mostra as 3 principais funcionalidades do **Raycast**, sendo elas o **Raycast** padrão, **ViewportPointToRay** e **ScreenPointToRay**.<br>
+Projeto que mostra as 3 principais funcionalidades do **Raycast**, sendo elas o **Raycast** a partir de um objeto, **ViewportPointToRay** e **ScreenPointToRay**.<br>
 Essas funções são demonstradas a partir de pequenos jogos simples de tiro ao alvo e de derrotar inimigos.
 Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detecção de alvo, Pontuação e Movimentação.
 
