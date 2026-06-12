@@ -155,7 +155,7 @@ if (Input.GetMouseButtonDown(0) && Cursor.lockState != CursorLockMode.Locked)
             TargetRay();
         }
 ```
-Isso chama a função ***TargetRay()*** quando o botão esquerdo do mouse é clicado e o mouse está travado no meio da tela.
+Isso chama a função ***TargetRay()*** quando o botão esquerdo do mouse é pressionado e o mouse está travado no meio da tela.
 
 ### Botão esquerdo com o mouse travado
 ```cs
@@ -186,18 +186,45 @@ Esse bloco de código chama uma série de funções com diversas condicionais qu
 
 ```cs
 if (hit.transform.name == "TargetSpawning" || hit.transform.CompareTag("Target"))
-                {
-                    TargetRay();
-                }
+{
+    TargetRay();
+}
 ```
 Ela replica a mesma coisa que aconteceria com o mouse destravado.
 
 ```cs
 if (hit.transform.CompareTag("Button"))
-                {
-                    Button buttonScript = hit.transform.GetComponent<Button>();
+{
+    Button buttonScript = hit.transform.GetComponent<Button>();
 
-                    buttonScript.ChangeSpeed(buttonScript.speedChanging);
-                }
+    buttonScript.ChangeSpeed(buttonScript.speedChanging);
+}
 ```
-Ela é ativada quando o raio detectar 
+Ela é ativada quando o raio detectar algum botão, assim chamando a sua função de alterar a velocidade do ***SpeedMultiplier***.
+
+```cs
+if (hit.transform.CompareTag("Enemy"))
+{
+    hitPositions(hit.point);
+    gameController.score += gameController.scoreGainAmount;
+    Destroy(hit.transform.gameObject);
+}
+```
+Essa condicional detecta se o raio atingiu um inimigo, e faz com que o inimigo seja destruído se verdadeiro.
+
+### Olhar diretamente para um botão:
+```cs
+if (Physics.Raycast(ray, out hit, Mathf.Infinity, hitMask))
+        {
+            string buttonTxt = "Press Left Mouse to interact";
+            if (hit.transform.CompareTag("Button"))
+            {
+                gameController.ScreenTextDisplay(buttonTxt);
+            }
+            else if (gameController.GetScreenText() == buttonTxt)
+            {
+                gameController.ScreenTextDisplay("");
+            }
+        }
+```
+Essa condicional faz com que apareça o texto de interação com o botão quando o jogador olha diretamente pra ele, atirando **Raycasts** diversas vezes até acertar em um botão.
