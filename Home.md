@@ -12,7 +12,8 @@ Algumas das suas funcionalidades incluem, mas não se resumem a: Disparo, Detec�
 
 
 
-MECÂNICAS <br>
+*MECÂNICAS* <br>
+
 Sistema de tiro utilizando *raycast* <br>
 
 Dentro da área inicial do jogo, alvos aparecem na parede e tem que ser eliminados utilizando o clique e o cursor do mouse em um tempo determinado. 
@@ -21,6 +22,15 @@ O sistema de raycast segue um fluxo simples de ser lançado a partir do clique, 
 Sistema de alvos<br>
 
 Nessa area, os alvos são distribuidos aleatoriamente em um espaço pré determinado, e após alguns segundos se autodestroem caso não sejam eliminados. A eliminação dos alvos se relaciona diretamente com o sistema de score.
+
+Sistema de Mudança de Velocidade<br>
+
+Próximo aos alvos, tem botões que quando pressionados, alteram a velocidade com qual os alvos aparecem e desaparecem na area.
+Esse sistema pode ser usado para testar as habilidades do jogador e seu tempo de reação, reforçando a dificuldade do jogo.
+
+Sistema de "Inimigos"<br>
+Saindo da área dos alvos normais, o jogador pode encontrar outros alvos vermelhos "Em patrulha". eles não reagem ou causam danos aos jogadores, mas se assemelham a formas humanòides para passar uma sensação de estar enfrentando inimigos reais.
+
 
 
 ***
